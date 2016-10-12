@@ -4,6 +4,8 @@
 
 [**Resources**](https://github.com/BMDSoftware/neji/wiki/Resources) 
 
+[**Formats**](https://github.com/BMDSoftware/neji/wiki/Formats) 
+
 [**CLI**](https://github.com/BMDSoftware/neji/wiki/CLI) 
 
 [**SDK**](https://github.com/BMDSoftware/neji/wiki/SDK) 
