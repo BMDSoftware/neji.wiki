@@ -30,3 +30,8 @@ Add the following **dependency**:
   <version>2.0</version>
 </dependency>
 ```
+
+# Requirements
+We recommend using the latest version of **Linux or MacOS** with **Java 7** or later.
+
+Neji runs on Windows but it performs slower, due to a C++ library dependency of GDep. If you do not use GDep, the performance of Neji on Windows is the same as on Linux or MacOS.
