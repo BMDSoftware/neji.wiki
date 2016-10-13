@@ -1,4 +1,4 @@
-# Installation
+# Download
 Installing Neji is simple:
 
 - Download the latest [distribution package](https://github.com/BMDSoftware/neji/releases/download/v2.0.0/neji-2.0.0.zip)
