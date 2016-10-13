@@ -1,4 +1,4 @@
-![Neji](https://cloud.bmd-software.com/s/JIC2UIe0uF2NyAc/download)
+![Neji](https://github.com/BMDSoftware/neji/raw/master/wiki/logo.png)
 
 Neji is a flexible and powerful platform for biomedical information extraction from scientific texts, such as patents, publications and electronic health records.
 
