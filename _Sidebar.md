@@ -15,3 +15,5 @@
 [**Challenges**](https://github.com/BMDSoftware/neji/wiki/Challenges) 
 
 [**Changelog**](https://github.com/BMDSoftware/neji/wiki/Changelog) 
+
+[**Team**](https://github.com/BMDSoftware/neji/wiki/Team) 
