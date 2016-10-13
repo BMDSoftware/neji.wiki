@@ -40,6 +40,8 @@ With Neji you can build processing pipelines for:
 
 
 ## Support and consulting
+[<img src="https://github.com/BMDSoftware/neji/raw/master/wiki/bmd.png" height="64">](https://www.bmd-software.com)
+
 Please contact [BMD Software](https://www.bmd-software.com) for further support and consulting services.
 
 
