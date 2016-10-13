@@ -6,6 +6,14 @@ Installing Neji is simple:
 - Use `./neji.sh` to annotate documents
 - Use `./nejiTrain.sh` to train new NER machine learning models
 
+The distribution package includes:
+
+- Shell scripts for using Neji
+- GDep and OpenNLP tools and models
+- NER model for Gene and Protein recognition
+- Example dictionaries
+- Example corpora to annotate and train
+
 Please visit the documentation pages to use Neji as: [CLI](https://github.com/BMDSoftware/neji/wiki/CLI) and [SDK](https://github.com/BMDSoftware/neji/wiki/SDK).
 
 # Maven
