@@ -17,9 +17,9 @@
 
 [**Formats**](https://github.com/BMDSoftware/neji/wiki/Formats) 
 
-[**Publications**](https://github.com/BMDSoftware/neji/wiki/Publications) 
-
 [**Challenges**](https://github.com/BMDSoftware/neji/wiki/Challenges) 
+
+[**Publications**](https://github.com/BMDSoftware/neji/wiki/Publications) 
 
 [**Changelog**](https://github.com/BMDSoftware/neji/wiki/Changelog) 
 
