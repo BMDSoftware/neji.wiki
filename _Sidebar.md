@@ -4,16 +4,18 @@
 
 [**Resources**](https://github.com/BMDSoftware/neji/wiki/Resources) 
 
-[**Annotation CLI**](https://github.com/BMDSoftware/neji/wiki/CLI) 
-
-[**Train CLI**](https://github.com/BMDSoftware/neji/wiki/CLI) 
+**CLI**
+- [**Annotate**](https://github.com/BMDSoftware/neji/wiki/CLI) 
+- [**Train**](https://github.com/BMDSoftware/neji/wiki/CLI) 
 
 **Web Server**
-- [**Create**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
-- [**Service**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
-- [**Administration**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
+- [**Start and create**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
+- [**Service page and REST API**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
+- [**Administration page**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
 
-[**SDK**](https://github.com/BMDSoftware/neji/wiki/SDK) 
+**SDK**
+- [**Annotate**](https://github.com/BMDSoftware/neji/wiki/CLI) 
+- [**Train**](https://github.com/BMDSoftware/neji/wiki/CLI) 
 
 [**Challenges**](https://github.com/BMDSoftware/neji/wiki/Challenges) 
 
