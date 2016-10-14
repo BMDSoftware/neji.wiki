@@ -15,8 +15,6 @@
 
 [**SDK**](https://github.com/BMDSoftware/neji/wiki/SDK) 
 
-[**Formats**](https://github.com/BMDSoftware/neji/wiki/Formats) 
-
 [**Challenges**](https://github.com/BMDSoftware/neji/wiki/Challenges) 
 
 [**Publications**](https://github.com/BMDSoftware/neji/wiki/Publications) 
