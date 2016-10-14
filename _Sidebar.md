@@ -8,7 +8,7 @@
 
 [**CLI**](https://github.com/BMDSoftware/neji/wiki/CLI) 
 
-[**Server**](https://github.com/BMDSoftware/neji/wiki/Server) 
+[**Web Server**](https://github.com/BMDSoftware/neji/wiki/WebServer) 
 
 [**SDK**](https://github.com/BMDSoftware/neji/wiki/SDK) 
 
