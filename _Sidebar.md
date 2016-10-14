@@ -11,7 +11,7 @@
 
 **Web Server**
 
-- [**Start and create**](https://github.com/BMDSoftware/neji/wiki/Server-Start) 
+- [**Start and create**](https://github.com/BMDSoftware/neji/wiki/Server-Create) 
 - [**Service page and REST API**](https://github.com/BMDSoftware/neji/wiki/Server-Service) 
 - [**Administration page**](https://github.com/BMDSoftware/neji/wiki/Server-Administration) 
 
