@@ -9,7 +9,7 @@
 [**Train CLI**](https://github.com/BMDSoftware/neji/wiki/CLI) 
 
 **Web Server**
-- [**Installation**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
+- [**Create**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
 - [**Service**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
 - [**Administration**](https://github.com/BMDSoftware/neji/wiki/Web-Server) 
 
