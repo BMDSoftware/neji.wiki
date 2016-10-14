@@ -4,6 +4,8 @@
 
 [**Resources**](https://github.com/BMDSoftware/neji/wiki/Resources) 
 
+[**Formats**](https://github.com/BMDSoftware/neji/wiki/Formats) 
+
 **CLI**
 
 - [**Annotate**](https://github.com/BMDSoftware/neji/wiki/CLI-Annotate) 
