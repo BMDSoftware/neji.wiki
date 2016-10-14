@@ -1,10 +1,10 @@
 ## Creators
-- David Campos ([david.campos@bmd-software.com](mailto:david.campos@bmd-software.com))
-- Sérgio Matos ([aleixomatos@ua.pt](mailto:aleixomatos@ua.pt))
-- José Luís Oliveira
+- David Campos ([davidcampos](https://github.com/davidcampos))
+- Sérgio Matos ([aleixomatos](https://github.com/aleixomatos))
+- José Luís Oliveira ([jloliveira](https://github.com/jloliveira))
 
 ## Contributors
-- Tiago Nunes
-- Eduardo Duarte
-- André Santos
-- José Sequeira
+- André Santos ([andrejeronimo](https://github.com/andrejeronimo))
+- José Sequeira ([jrsequeira](https://github.com/JRSequeira))
+- Eduardo Duarte ([edduarte](https://github.com/edduarte))
+- Tiago Nunes ([tnunes](https://github.com/tnunes))
