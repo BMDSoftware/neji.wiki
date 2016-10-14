@@ -5,6 +5,7 @@ Installing Neji is simple:
 - Extract the compressed file
 - Use `./neji.sh` to annotate documents
 - Use `./nejiTrain.sh` to train new NER machine learning models
+- Use `./nejiWeb.sh` to create a new Web server
 
 The distribution package includes:
 

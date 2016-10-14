@@ -46,7 +46,7 @@ With Neji you can build text mining processing pipelines for:
 
 
 ## Support and consulting
-[<img src="https://raw.githubusercontent.com/wiki/BMDSoftware/neji/images/bmd.png" height="64">](https://www.bmd-software.com)
+[<img src="https://raw.githubusercontent.com/wiki/BMDSoftware/neji/images/bmd.png" height="64" alt="BMD Software">](https://www.bmd-software.com)
 
 Please contact [BMD Software](https://www.bmd-software.com) for professional support and consulting services.
 
