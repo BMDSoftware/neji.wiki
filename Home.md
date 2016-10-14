@@ -1,11 +1,16 @@
-![Neji](https://github.com/BMDSoftware/neji/raw/master/wiki/logo.png)
+![Neji](images/logo.png)
 
 Neji is a flexible and powerful platform for biomedical information extraction from scientific texts, such as patents, publications and electronic health records.
 
 **Please use the right menu to access further documentation.**
 
 ## What is new in Neji 2?
-- Gimli for machine learning NER training
+- **Neji Web Server** 
+	- Management of annotation services and respective dictionaries and machine-learning models
+	- Web page with interactive annotation for each service
+	- REST API for each service
+- **Gimli for machine learning NER training**
+	- Gimli is now easier to use with faster training and processing times. Its functionalities are now integrated into Neji, providing the same high accuracy previously achieved
 - Multiple linguistic parsers support, for general text and multi-language
 - Support to additional input and output formats, including BioC
 - SDK usability improvements
@@ -14,8 +19,9 @@ Neji is a flexible and powerful platform for biomedical information extraction f
 
 
 ## What you can do with Neji?
-With Neji you can build processing pipelines for:
+With Neji you can build text mining processing pipelines for:
 
+- Rapidly **create REST services** and interactive **web pages** for text mining tasks
 - **Concept recognition:**
     - Dictionary-based, Machine learning-based and Rule-based
 - **Train machine learning models for NER (Named Entity Recognition):**
@@ -40,9 +46,9 @@ With Neji you can build processing pipelines for:
 
 
 ## Support and consulting
-[<img src="https://github.com/BMDSoftware/neji/raw/master/wiki/bmd.png" height="64">](https://www.bmd-software.com)
+[<img src="images/bmd.png" height="64">](https://www.bmd-software.com)
 
-Please contact [BMD Software](https://www.bmd-software.com) for further support and consulting services.
+Please contact [BMD Software](https://www.bmd-software.com) for professional support and consulting services.
 
 
 ## Copyright and license
