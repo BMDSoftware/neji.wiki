@@ -58,6 +58,38 @@ P00029953T0045|17 22|lipase
 P00030183T0000|33 38|HLA-B5
 ```
 
+# JNLPBA
+This corpus should be provided using only one file, which already contains the abstracts, sentences, tokens and annotations.
+The abstract must be identified by the respective MEDLINE identifier, using the format: ###MEDLINE:ID.
+
+Each token is provided in one line, which contains the token and the respective label separated by a tab (\t). The labels should follow the BIO encoding format:
+
+- "B": the first token of the entity name;
+- "I": the other tokens of the entity name;
+- "O": the tokens that do not make part of any entity name.
+
+Since several entity types could be used in this format, each label ("B" or "I") should contain a suffix of the semantic type: -protein, -DNA, -RNA, -cell_type and -cell_line.
+Each sentence is a block of tokens. Different sentences should be separated by an empty line.
+
+```
+IL-2	B-DNA
+gene	I-DNA
+expression	O
+and	O
+NF-kappa	B-protein
+B	I-protein
+activation	O
+through	O
+CD28	B-protein
+requires	O
+reactive	O
+oxygen	O
+production	O
+by	O
+5-lipoxygenase	B-protein
+.	O
+```
+
 ## IeXML
 Description available soon.
 
