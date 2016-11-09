@@ -1,6 +1,6 @@
 If users do not want to take advantage of the Annotation CLI tool, it is also straightforward to annotate a document programatically. 
 
-The following source code snippet shows how to annotate a document, by crating a processing pipeline and using the data provided on the "example" folder.
+The following source code snippet shows how to annotate a document, by creating a processing pipeline and using the data provided on the "example" folder.
 
 ```java
 // Set files
