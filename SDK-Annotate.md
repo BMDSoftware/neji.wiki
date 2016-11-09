@@ -50,6 +50,7 @@ MLHybrid mlModelMatcher = new MLHybrid(model.getCrf(), "prge");
         .add(dictionaryMatcher2)
         .add(mlModelMatcher)
         .add(writer);
+
 OutputStream outputStream = pipeline.run(documentStream).get(0);
 
 // Write annotations to output file
