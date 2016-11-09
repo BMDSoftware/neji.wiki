@@ -64,7 +64,7 @@ outputStream.close();
 parser.close();
 ```
 
-To annotate a set of documents, users can also develop a pipeline processor and process the documents using the batch helper. First, a processor taking adavntage of the pipeline features must be implmented.
+To annotate a set of documents, users can also develop a pipeline processor and process the documents using the batch helper. First, a processor taking adavntage of the pipeline features must be implemented.
 
 The next snippets show the construction of a complete pipeline processor, considering a specific context, input and output documents provided in the constructor.
 
