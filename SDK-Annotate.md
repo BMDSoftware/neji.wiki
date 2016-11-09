@@ -63,3 +63,57 @@ outputStream.close();
 // Close parser
 parser.close();
 ```
+
+To annotate a set of documents, users can also develop a pipeline processor and process the documents using the batch helper. First, a processor taking adavntage of the pipeline features must be implmented.
+
+The next snippets show the construction of a complete pipeline processor, considering a specific context, input and output documents provided in the constructor.
+
+```java
+public class ExampleProcessor extends BaseProcessor {
+
+    private InputFile inputFile;
+    private List<OutputFile> outputFiles;
+    private boolean addAnnotationsWithoutIDs;
+    
+    public ExampleProcessor(Context context, InputFile inputFile, List<OutputFile> outputFiles, boolean addAnnotationsWithoutIDs) {
+        super(context);
+        this.inputFile = inputFile;
+        this.outputFiles = outputFiles;
+        this.addAnnotationsWithoutIDs = addAnnotationsWithoutIDs;
+    }
+    
+    @Override
+    public void run() {
+        
+        try {
+            
+            // Take context and context processors
+            Context context = getContext();
+            ContextProcessors cp = getContext().take();
+        
+            // Get corpus
+            Corpus corpus = inputFile.getCorpus();
+
+            // Create pipeline
+            Pipeline pipeline = new DefaultPipeline(corpus);
+            instantiateModules(context.getDictionaries(), context.getModels(), 
+                    cp, context, pipeline, null, addAnnotationsWithoutIDs);
+
+            // Run pipeline to process file
+            List<OutputStream> outputStreams = new ArrayList();
+            for (OutputFile outFile : outputFiles) {
+                outputStreams.add(outFile.getOutStream());
+            }
+            
+            pipeline.run(inputFile.getInStream(), outputStreams);
+
+            // Return processors
+            context.put(cp);
+            pipeline.clear();
+        
+        } catch (Exception ex) {
+            throw new RuntimeException(ex);
+        }       
+    }
+}
+```
