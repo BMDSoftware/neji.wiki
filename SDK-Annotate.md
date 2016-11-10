@@ -64,9 +64,9 @@ outputStream.close();
 parser.close();
 ```
 
-To annotate a set of documents, users can also develop a pipeline processor and process the documents using the batch helper. First, a processor taking adavntage of the pipeline features must be implemented.
+To annotate a set of documents, users can also develop a pipeline processor and process the documents using the batch helper. First, a processor taking advantage of the pipeline features must be implemented. Then, this pipeline processor must be used to perform batch processing of documents available in a directory.
 
-The next snippets show the construction of a complete pipeline processor, considering a specific context, input and output documents provided in the constructor.
+The next snippets show the construction of a complete pipeline processor, considering a specific context, input and output documents provided in the constructor. And also, how a context is created considering input dictionaries and models directories, and how a batch is created.
 
 ```java
 public class ExampleProcessor extends BaseProcessor {
@@ -116,4 +116,41 @@ public class ExampleProcessor extends BaseProcessor {
         }       
     }
 }
+```
+
+```java
+// Set files
+String documentsDirectory = "example/annotate/in/";
+String outputDirectory = "example/annotate/out/";
+        
+// Set resources
+String dictionariesDirectory = "example/dictionaries/";
+String modelsDirectory = "example/models/";
+       
+// Set input and output formats
+InputFormat inputFormat = InputFormat.RAW;
+List<OutputFormat> outputFormats = new ArrayList();
+outputFormats.add(OutputFormat.A1);
+        
+// Create context
+ContextConfiguration config = new ContextConfiguration.Builder()
+         .withInputFormat(inputFormat)
+         .withOutputFormats(outputFormats)
+         .withParserTool(ParserTool.GDEP)
+         .withParserLanguage(ParserLanguage.ENGLISH)
+         .withParserLevel(ParserLevel.CHUNKING)
+         .build();
+        
+Context context = new Context(config, modelsDirectory, dictionariesDirectory);
+        
+// Create batch executor
+boolean compressed = false;
+int numThreads = 1;
+BatchExecutor batch = new FileBatchExecutor(documentsDirectory, outputDirectory, compressed, numThreads, false, true);
+  
+// Get processor class
+Class c = ExampleProcessor.class;
+       
+// Run batch processing
+batch.run(c, context);
 ```
