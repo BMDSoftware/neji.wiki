@@ -49,5 +49,5 @@ inputStream.close();
 
 // Get trained model and write to file
 CRFModel model = (CRFModel) pipelinePhase2.getModuleData("TRAINED_MODEL").get(0);
-model.write(new FileOutputStream(modelFile));
+model.write(new GZIPOutputStream(new FileOutputStream(modelFile)));
 ```
